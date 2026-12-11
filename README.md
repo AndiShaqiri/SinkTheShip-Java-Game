@@ -39,3 +39,7 @@ Hit!
 - [`SinkTheShip.java`](SinkTheShip/SinkTheShip.java) handles the game loop, input, and scoring.
 - [`Board.java`](SinkTheShip/Board.java) finds valid placements and randomly places the fleet.
 - [`Ship.java`](SinkTheShip/Ship.java) tracks each ship's remaining squares.
+
+## Credits
+
+I built this project while working through the Battleship-style exercise in *Head First Java* (O’Reilly Media).
